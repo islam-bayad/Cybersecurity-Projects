@@ -125,3 +125,20 @@ Through this project, practical knowledge was gained in:
 
 This project is documented for educational purposes and is based on a controlled laboratory environment.
 
+
+# Project Screenshots
+
+Selected figures extracted from the project report to document the laboratory implementation.
+
+| File | Description |
+|---|---|
+| `01-proxmox-kali-vm-console.png` | Kali Linux virtual machine console in Proxmox VE. |
+| `02-nps-active-directory-registration.png` | Registering NPS in Active Directory. |
+| `03-nps-radius-client.png` | Adding FortiGate as an NPS RADIUS client. Sensitive address fields are concealed. |
+| `04-kali-connectivity-test.png` | Kali Linux connectivity test. Network addressing is concealed. |
+| `05-fortigate-firewall-policy.png` | Example FortiGate firewall deny policy. |
+| `06-active-directory-service-policy.png` | FortiGate policy allowing required Active Directory services. |
+| `07-successful-domain-authentication.png` | Successful sign-in using a domain account. The account identifier has been anonymized. |
+| `08-blocked-web-access-from-kali.png` | Web access attempt from Kali Linux blocked by the firewall. IP addresses have been anonymized. |
+
+**Privacy note:** Sensitive network addressing and authentication details have been concealed where visible. These images are documentation excerpts from the project report, not newly performed tests.
