@@ -14,6 +14,7 @@ An individual academic project focused on designing and implementing an open-sou
 - Technologies: Prometheus, Grafana, Node Exporter, Loki, Promtail, Wazuh, Suricata, Docker, and Docker Compose.
 
 [View Project](./01-Centralized-Monitoring/)
+
 02. Manual Penetration Testing of vsftpd 2.3.4
 
 An academic penetration testing project conducted in a laboratory environment, focusing on the manual exploitation of a known vulnerability in vsftpd 2.3.4.
