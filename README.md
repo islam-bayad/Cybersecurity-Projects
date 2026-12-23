@@ -1,8 +1,8 @@
 Cybersecurity Projects
 
-Welcome to my cybersecurity project. 
+Welcome to my cybersecurity projects repository.
 
-This repository brings together academic projects focused on Network Security, System Monitoring, Intrusion Detection, and Penetration Testing.
+This repository brings together academic projects focused on network security, system monitoring, intrusion detection, and penetration testing.
 
 Projects
 
@@ -10,9 +10,8 @@ Projects
 
 An individual academic project focused on designing and implementing an open-source platform for system monitoring, centralized log management, and network intrusion detection.
 
-Environment: Ubuntu 24.04
-
-Technologies: Prometheus, Grafana, Node Exporter, Loki, Promtail, Wazuh, Suricata, Docker, and Docker Compose.
+- Environment: Ubuntu 24.04
+- Technologies: Prometheus, Grafana, Node Exporter, Loki, Promtail, Wazuh, Suricata, Docker, and Docker Compose.
 
 "View Project" (./01-Centralized-Monitoring/)
 
@@ -25,7 +24,5 @@ An academic penetration testing project conducted in a laboratory environment, f
 About This Repository
 
 These projects reflect my academic work and practical interest in cybersecurity, Linux environments, infrastructure monitoring, and security testing.
-
----
 
 Field of Interest: Network Security & Cybersecurity
