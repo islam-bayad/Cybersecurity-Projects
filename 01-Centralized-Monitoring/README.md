@@ -56,16 +56,16 @@ Grafana – System Health Monitoring
 
 Grafana – Disk Usage Monitoring
 
-"Grafana Disk Usage" (./screenshots/grafana-disk-usage.png)
+![Grafana Disk Usage](https://raw.githubusercontent.com/islam-bayad/Cybersecurity-Projects/main/01-Centralized-Monitoring/screenshots/grafana-disk-usage.png) 
 
 Loki – Log Volume Monitoring
 
-"Loki Log Volume" (./screenshots/loki-log-volume.png)
+![Loki Log Volume](https://raw.githubusercontent.com/islam-bayad/Cybersecurity-Projects/main/01-Centralized-Monitoring/screenshots/loki-log-volume.png)
 
 Wazuh – Web Interface
 
-"Wazuh Login" (./screenshots/wazuh-login.png)
-
+![Wazuh Login](https://raw.githubusercontent.com/islam-bayad/Cybersecurity-Projects/main/01-Centralized-Monitoring/screenshots/wazuh-login.png)
+ 
 Suricata – Security Logs Visualization
 
-"Suricata Logs in Grafana" (./screenshots/suricata-logs-in-grafana.png)
+![Suricata Logs in Grafana](https://raw.githubusercontent.com/islam-bayad/Cybersecurity-Projects/main/01-Centralized-Monitoring/screenshots/suricata-logs-in-grafana.png)
