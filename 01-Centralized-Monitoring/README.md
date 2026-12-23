@@ -48,20 +48,24 @@ The project explores the deployment and configuration of open-source tools to bu
 
 Project Screenshots
 
-The following screenshots illustrate the monitoring and intrusion detection platform implemented during this project.
+The following screenshots illustrate the main components and monitoring capabilities of the implemented platform.
 
-Grafana – Health Check
+Grafana – System Health Monitoring
 
 "Grafana Health Check" (./screenshots/grafana-health-check.png)
+
+Grafana – Disk Usage Monitoring
+
+"Grafana Disk Usage" (./screenshots/grafana-disk-usage.png)
 
 Loki – Log Volume Monitoring
 
 "Loki Log Volume" (./screenshots/loki-log-volume.png)
 
-Suricata – Logs Visualization
-
-"Suricata Logs in Grafana" (./screenshots/suricata-logs-in-grafana.png)
-
 Wazuh – Web Interface
 
 "Wazuh Login" (./screenshots/wazuh-login.png)
+
+Suricata – Security Logs Visualization
+
+"Suricata Logs in Grafana" (./screenshots/suricata-logs-in-grafana.png)
