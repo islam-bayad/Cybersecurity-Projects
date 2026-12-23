@@ -45,3 +45,23 @@ Main Objectives
 Project Scope
 
 The project explores the deployment and configuration of open-source tools to build a centralized monitoring and security platform in a Linux environment.
+
+Project Screenshots
+
+The following screenshots illustrate the monitoring and intrusion detection platform implemented during this project.
+
+Grafana – Health Check
+
+"Grafana Health Check" (./screenshots/grafana-health-check.png)
+
+Loki – Log Volume Monitoring
+
+"Loki Log Volume" (./screenshots/loki-log-volume.png)
+
+Suricata – Logs Visualization
+
+"Suricata Logs in Grafana" (./screenshots/suricata-logs-in-grafana.png)
+
+Wazuh – Web Interface
+
+"Wazuh Login" (./screenshots/wazuh-login.png)
