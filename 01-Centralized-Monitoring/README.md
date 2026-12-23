@@ -11,7 +11,20 @@ Environment
 - Operating System: Ubuntu 24.04
 - Project Type: Individual Academic Project
 
-Technologies and Tools
+Technologies & Tools
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Ubuntu-24.04-E95420?logo=ubuntu&logoColor=white" />
+  <img src="https://img.shields.io/badge/Prometheus-Monitoring-E6522C?logo=prometheus&logoColor=white" />
+  <img src="https://img.shields.io/badge/Grafana-Visualization-F46800?logo=grafana&logoColor=white" />
+  <img src="https://img.shields.io/badge/Node_Exporter-Metrics-E6522C?logo=prometheus&logoColor=white" />
+  <img src="https://img.shields.io/badge/Loki-Log_Management-F46800?logo=grafana&logoColor=white" />
+  <img src="https://img.shields.io/badge/Promtail-Log_Collection-F46800?logo=grafana&logoColor=white" />
+  <img src="https://img.shields.io/badge/Wazuh-Security-005571?logo=wazuh&logoColor=white" />
+  <img src="https://img.shields.io/badge/Suricata-Network_IDS-EF3B2D?logo=suricata&logoColor=white" />
+  <img src="https://img.shields.io/badge/Docker-Containers-2496ED?logo=docker&logoColor=white" />
+  <img src="https://img.shields.io/badge/Docker_Compose-Deployment-2496ED?logo=docker&logoColor=white" />
+</p>Tools Description
 
 - Prometheus: System monitoring and metrics collection.
 - Grafana: Metrics visualization and dashboards.
