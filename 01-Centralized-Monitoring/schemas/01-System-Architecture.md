@@ -1,3 +1,9 @@
+
+# System Architecture
+
+This diagram illustrates the main infrastructure and monitoring components of the centralized monitoring and intrusion detection platform.
+
+```mermaid
 flowchart TB
     A["Ubuntu 24.04 Host"]
     B["Docker Environment"]
@@ -13,3 +19,4 @@ flowchart TB
     C --> PT["Promtail"]
     C --> W["Wazuh"]
     C --> S["Suricata"]
+```
