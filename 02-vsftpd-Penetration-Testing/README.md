@@ -129,3 +129,16 @@ All testing activities were performed in an authorized environment. Unauthorized
 <p align="center">
   <strong>Cybersecurity Projects | Learning • Testing • Securing</strong>
 </p>
+
+
+## Screenshots & Evidence
+
+### 1. Lab Environment
+![Lab Environment](screenshots/01-lab-environment.png)
+
+### 2. Nmap Scan
+![Nmap Scan](screenshots/02-nmap-scan.png)
+
+### 3. Metasploit Startup
+![Metasploit Startup](screenshots/03-metasploit-startup.png)
+
