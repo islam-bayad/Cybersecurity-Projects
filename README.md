@@ -13,13 +13,13 @@ An individual academic project focused on designing and implementing an open-sou
 - Environment: Ubuntu 24.04
 - Technologies: Prometheus, Grafana, Node Exporter, Loki, Promtail, Wazuh, Suricata, Docker, and Docker Compose.
 
-"View Project" (./01-Centralized-Monitoring/)
-
+[View Project](./01-Centralized-Monitoring/)
 02. Manual Penetration Testing of vsftpd 2.3.4
 
 An academic penetration testing project conducted in a laboratory environment, focusing on the manual exploitation of a known vulnerability in vsftpd 2.3.4.
 
-"View Project" (./02-vsftpd-Penetration-Testing/)
+[View Project](./02-vsftpd-Penetration-Testing/)
+
 
 03. Secure Network Infrastructure
 
@@ -31,7 +31,7 @@ An academic project focused on designing and implementing a secure virtualized n
 - Technologies: Active Directory, NPS, RADIUS, and Kali Linux.
 - Main Focus: Network segmentation, access control, centralized authentication, and security testing.
 
-"View Project" (./03-Secure-Network-Infrastructure/)
+[View Project](./03-Secure-Network-Infrastructure/)
 
 About This Repository
 
