@@ -52,7 +52,7 @@ The following screenshots illustrate the main components and monitoring capabili
 
 Grafana – System Health Monitoring
 
-"Grafana Health Check" (./screenshots/grafana-health-check.png)
+![Grafana Health Check](./screenshots/grafana-health-check.png) 
 
 Grafana – Disk Usage Monitoring
 
